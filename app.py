@@ -3,7 +3,7 @@ import os
 from flask import Flask, request, render_template_string, redirect, url_for
 
 app = Flask(__name__)
-app.config["CSV_FILE"] = "contacts.csv"
+app.config["CSV_FILE"] = os.environ.get("CONTACTS_CSV", "contacts.csv")
 FIELDNAMES = ["id", "nom", "prenom", "telephone", "email"]
 
 HTML_TEMPLATE = """
