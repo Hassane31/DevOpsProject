@@ -10,8 +10,7 @@ L'objectif est d'automatiser les étapes Build, Test, Package et Deploy avec Doc
 
 ## 2. Membres de l'équipe
 
-- Nom et prénom : À compléter
-- Binôme / trinôme : À compléter si applicable
+- Nom et prénom : laabane hassene
 
 ## 3. Technologies
 
@@ -136,4 +135,4 @@ L'étape Deploy de ce mini-projet démarre et vérifie le conteneur sur le runne
 
 ## 10. Lien du dépôt
 
-À compléter : `https://github.com/USERNAME/REPOSITORY`
+ : `https://github.com/Hassane31/DevOpsProject`
